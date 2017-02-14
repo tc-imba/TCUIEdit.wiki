@@ -33,6 +33,12 @@ _MYWEDoSomethingFunction_Category=TC_MYWE
 ```
 TC_MYWE=新分类[MYWE],ReplaceableTextures\PassiveButtons\XXXXXXXXXXXXXXx.blp（填写分类图标路径）
 ```
+此时，jass中应该有类似的一条函数
+```
+function MYWEDoSomethingFunction takes real A, integer B, real C, integer D returns nothing
+    // Do something here
+endfunction
+```
 
 然后需要修改`TriggerStrings.txt`
 
